@@ -150,7 +150,7 @@
     "filter-anything": "^3.0.7",
     "globby": "^13.2.2",
     "merge-anything": "^5.1.7",
-    "minimatch": "^9.0.3",
+    "minimatch": "^11.0.0",
     "remove-anything": "^1.0.5",
     "schob": "^1.0.2",
     "unplugin": "^1.5.0"
